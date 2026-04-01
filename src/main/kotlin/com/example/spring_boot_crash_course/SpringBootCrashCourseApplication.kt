@@ -1,0 +1,12 @@
+package com.example.spring_boot_crash_course
+
+import org.springframework.boot.autoconfigure.SpringBootApplication
+import org.springframework.boot.mongodb.autoconfigure.MongoReactiveAutoConfiguration
+import org.springframework.boot.runApplication
+
+@SpringBootApplication(exclude = [MongoReactiveAutoConfiguration::class])
+class SpringBootCrashCourseApplication
+
+fun main(args: Array<String>) {
+    runApplication<SpringBootCrashCourseApplication>(*args)
+}
